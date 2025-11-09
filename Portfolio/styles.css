@@ -1,0 +1,72 @@
+:root{
+ --bg: #F5EFE6;          /* Creamy off-white background */
+  --card: #E8D8C4;        /* Soft latte beige for cards */
+  --muted: #A67B5B;       /* Muted caramel brown for text/icons */
+  --accent: #6F4E37;      /* Deep coffee brown for highlights/buttons */
+  --text-primary: #2C1810; /* Dark chocolate text */
+  --text-secondary: #5B4636; /* Muted brown for paragraph text */
+  --radius:12px;
+  --max-width:1100px;
+  --gap:24px;
+  font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  background:var(--bg);
+  color:#4a3c2f;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+.container{max-width:var(--max-width);margin:0 auto;padding:48px 20px}
+.site-header{backdrop-filter: blur(6px);position:sticky;top:0;background: #f3f0f0ad;border-bottom:1px solid rgba(153, 35, 35, 0.04);z-index:40}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+n.logo{font-weight:700;text-decoration:none;color:inherit}
+.nav-links{list-style:none;margin:0;padding:0;display:flex;gap:16px}
+.nav-links a{text-decoration:none;color:var(--muted);font-weight:500}
+.hero{display:grid;grid-template-columns:1fr 320px;gap:32px;align-items:center}
+.hero-photo img{width:280px;height:280px;object-fit:cover;border-radius:20px;border:6px solid #a18168;;box-shadow:0 8px 30px #d1b7a4;}
+.hero h1{margin:0;font-size:2.2rem}
+a {
+color: var(--accent); text-decoration: none;transition: color 0.3s ease;}a:hover {color: var(--muted);text-decoration: underline;}
+.name{color:var(--accent)}
+.subtitle{color:var(--muted);margin-top:6px;margin-bottom:12px}
+.btn{display:inline-block;padding:10px 16px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
+.btn-outline{background:transparent;color:var(--accent);border:2px solid rgba(37,99,235,0.12);margin-left:8px}
+.intro{color:var(--muted);max-width:55ch}
+.about, .skills, .projects, .achievements, .contact{margin-top:36px;background:transparent}
+.skills .skill-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.skill{background:var(--card);padding:14px;border-radius:12px;box-shadow:0 6px 18px rgba(15,23,42,0.04)}
+.skill-title{font-weight:600;margin-bottom:8px}
+
+.progress{height:12px;background:#5B4636;;border-radius:8px;overflow:hidden}
+.progress span{display:block;height:100%;background:linear-gradient(90deg,var(--accent),#efd4ac);width:var(--w,50%);text-align:right;padding-right:8px;color:#fff;font-weight:600;font-size:12px;line-height:12px}
+.projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.project-card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(15,23,42,0.04)}
+.tech{color:var(--muted);font-size:13px;margin-top:8px}
+.links a{color:var(--accent);text-decoration:none}
+.badge-grid{display:flex;flex-wrap:wrap;gap:12px}
+
+.badge{background:#fff;padding:10px 12px;border-radius:10px;box-shadow:0 6px 18px rgba(15,23,42,0.04);font-weight:600}
+.contact-form{display:grid;gap:10px;max-width:520px;margin-top:12px}
+.contact-form label{display:block;font-size:14px;color:var(--muted)}
+.contact-form input,.contact-form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e6e9ef;font-size:14px}
+.form-status{color:var(--muted);font-size:14px;margin-top:8px}
+
+.site-footer{border-top:1px solid rgba(119, 26, 26, 0.04);padding:20px 0;margin-top:36px;background:transparent}
+/* reveal animations */
+.reveal{opacity:0;transform:translateY(12px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.9,.2,1)}
+.reveal.visible{opacity:1;transform:none}
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr;grid-template-rows:auto 1fr}
+  .hero-photo{display:flex;justify-content:center}
+  .hero-photo img{width:200px;height:200px}
+  .container{padding:28px 16px}
+
+}
+@media (max-width:560px){
+  .nav-links{display:none}
+}
+/* Small utilities */
+.small{font-size:.9rem;color:var(--muted)}

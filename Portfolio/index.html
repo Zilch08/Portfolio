@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>PRIYANSHU RAJ — Portfolio</title>
+  <meta name="description" content="Personal portfolio of [Your Name] — AI & ML Enthusiast | Engineering Student">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="#home" class="logo">PRIYANSHU RAJ</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero container reveal">
+      <div class="hero-content">
+        <h1>Hello — I'm <span class="name">Priyanshu Raj</span></h1>
+        <p class="subtitle">Galgotias University | Engineering Student</p>
+        <p class="cta-row">
+          <a class="btn" href="assets/resume.pdf" download>Download Resume</a>
+          <a class="btn btn-outline" href="#contact">Contact Me</a>
+        </p>
+        <p class="intro">I’m a tech enthusiast and problem-solver passionate about programming, AI, and game development. I create projects that blend creativity with technical expertise and thrive on learning and building meaningful solutions.</p>
+      </div>
+      <div class="hero-photo">
+        <img src="assets/profile.png" alt="Profile photo"/>
+      </div>
+    </section>
+
+    <section id="about" class="about container reveal">
+      <h2>About</h2>
+      <p>I am a passionate and driven technology enthusiast with a strong interest in programming, artificial intelligence, machine learning, and game development using tools like Unreal Engine. I enjoy exploring innovative ideas, solving complex problems, and building projects that combine creativity with technical expertise. Through my academic journey and personal projects, I have developed a solid foundation in core concepts while continuously seeking opportunities to learn and grow.
+I thrive in environments that challenge me to think critically and adapt quickly. Beyond technical skills, I value collaboration, creativity, and personal development, believing that these qualities are essential for meaningful impact. My goal is to leverage my knowledge and skills to contribute to innovative projects, deliver practical solutions, and evolve as a professional in the technology space. I am excited about opportunities that allow me to push boundaries and turn ideas into real-world applications.</p>
+    </section>
+
+    <section id="skills" class="skills container reveal">
+      <h2>Skills</h2>
+      <div class="skill-grid">
+        <div class="skill">
+          <div class="skill-title">C</div>
+          <div class="progress"><span style="--w:90%">90%</span></div>
+        </div>
+        <div class="skill">
+          <div class="skill-title">HTML5</div>
+          <div class="progress"><span style="--w:95%">95%</span></div>
+        </div>
+        <div class="skill">
+          <div class="skill-title">CSS</div>
+          <div class="progress"><span style="--w:80%">80%</span></div>
+        </div>
+        <div class="skill">
+          <div class="skill-title">JavaScript</div>
+          <div class="progress"><span style="--w:30%">30%</span></div>
+        </div>
+        <div class="skill">
+          <div class="skill-title">Communication</div>
+          <div class="progress"><span style="--w:85%">75%</span></div>
+        </div>
+        <div class="skill">
+          <div class="skill-title">Blender</div>
+          <div class="progress"><span style="--w:40%">40%</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects container reveal">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <h3>Project One</h3>
+          <p>Portfolio website showcasing my first thing ever.</p>
+          <p class="tech">Tech: HTML5, CSS, Javascript</p>
+          <p class="links"><a href="#">GitHub</a> • <a href="#">Demo</a></p>
+        </article>
+
+        <article class="project-card">
+          <h3>Project Two</h3>
+          <p>In progress...</p>
+          <p class="tech">Tech: .......</p>
+          <p class="links"><a href="#">GitHub</a></p>
+        </article>
+
+        <article class="project-card">
+          <h3>Project Three</h3>
+          <p>In progress....</p>
+          <p class="tech">Tech: ,....</p>
+          <p class="links"><a href="#">GitHub</a> • <a href="#">Live</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="achievements" class="achievements container reveal">
+      <h2>Achievements & Certifications</h2>
+      <div class="badge-grid">
+        <div class="badge">Innospark Ideathon</div>
+        <div class="badge">Oracle Foundation Associate</div>
+        <div class="badge"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact container reveal">
+      <h2>Contact</h2>
+      <p>You can reach me via email or connect on LinkedIn / GitHub.</p>
+      <ul class="socials">
+        <li>Email: <a href="priyanshu776394@gmail.com">priyanshu776394@gmail.com</a></li>
+        <li>LinkedIn: <a href="www.linkedin.com/in/priyanshu-raj-zilch08">linkedin.com/in/Priyanshu Raj</a></li>
+        <li>GitHub: <a href="https://github.com/Zilch08">github.com/Zilch08</a></li>
+      </ul>
+
+      <form id="contactForm" class="contact-form">
+        <label>
+          Name
+          <input type="text" name="name" required />
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" required />
+        </label>
+        <label>
+          Message
+          <textarea name="message" rows="4" required></textarea>
+        </label>
+        <button type="submit" class="btn">Send</button>
+        <p id="formStatus" class="form-status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Priyanshu Raj. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
